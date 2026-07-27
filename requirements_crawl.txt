@@ -1,0 +1,8 @@
+# 爬虫运行环境（venv_crawl）：crawl4ai 抓取百度/维基百科
+# 安装后还需执行：playwright install chromium
+Crawl4AI==0.9.2
+playwright==1.61.0
+beautifulsoup4==4.15.0
+lxml==6.1.1
+requests==2.34.2
+pydantic==2.13.4
